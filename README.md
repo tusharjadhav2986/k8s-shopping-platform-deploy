@@ -1,7 +1,3 @@
-# k8s-shopping-platform-deploy
-Complete end-to-end shopping platform deployed on Minikube, featuring NGINX, Node.js, Apache, MySQL, Redis, MongoDB and Kubernetes.
-
-
 # **Deploy a complete shopping website on Minikube – MacBook M5**
 
 My recommendation is to use the **Threadline Shop project** that you have uploaded. It already contains the application code, Dockerfiles, Kubernetes YAML manifests, database configurations, deployment scripts and testing scripts.
